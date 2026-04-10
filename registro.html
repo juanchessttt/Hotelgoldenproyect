@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Usuario</title>
+    <link rel="stylesheet" href="CSS/registro.css">
+</head>
+
+<body>
+
+    <div class="register-container">
+        <h2>Registro de Usuario</h2>
+        <div>
+            <form action="PHP/registro.php" method="POST" class="formulario2">
+
+                <!-- Nombres -->
+                <label for="nombres">Nombres:</label>
+                <input type="text" id="nombres" name="nombres" required>
+
+                <!-- Apellidos -->
+                <label for="apellidos">Apellidos:</label>
+                <input type="text" id="apellidos" name="apellidos" required>
+
+                <!-- Tipo de Documento -->
+                <label for="tipoDocumento">Tipo de Documento:</label>
+                <select id="tipoDocumento" name="id_tipoDocumento" required>
+                    <option value="">Seleccione...</option>
+                    <option value="1">Cedula</option>
+                    <option value="2">Pasaporte</option>
+                    <option value="3">Tarjeta de Identidad</option>
+                </select>
+
+                <!-- Número de Documento -->
+                <label for="nroDocumento">Número de Documento:</label>
+                <input type="text" id="nroDocumento" name="nro_Documento" required>
+
+                <!-- Ciudad -->
+                <label for="ciudad">Ciudad:</label>
+                <select id="ciudad" name="id_Ciudad" required>
+                    <option value="">Seleccione...</option>
+                    <option value="1">Manizales</option>
+                    <option value="2">La Dorada</option>
+                    <option value="3">Bogotá</option>
+                </select>
+
+                <!-- Email -->
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <!-- Contraseña -->
+                <label for="password">Contraseña:</label>
+                <input type="password" id="password" name="contraseña" required>
+
+                <!-- Botón de envío -->
+                <button type="submit" class="btn">Registrarse</button>
+                <a href="../index.html" class="btn-warning">Volver al inicio</a>
+            </form>
+        </div>
+    </div>
+
+</body>
+
+</html>
